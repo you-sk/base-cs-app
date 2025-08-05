@@ -1,0 +1,31 @@
+Id,Name,Category,Price,Stock
+1,Gaming Laptop,Electronics,1299.99,15
+2,Wireless Mouse,Electronics,29.99,150
+3,USB-C Hub,Electronics,49.99,85
+4,Mechanical Keyboard,Electronics,89.99,45
+5,Monitor Stand,Office,39.99,120
+6,Desk Lamp,Office,24.99,200
+7,Ergonomic Chair,Office,299.99,25
+8,Standing Desk,Office,499.99,18
+9,Coffee Maker,Kitchen,79.99,60
+10,Blender,Kitchen,49.99,75
+11,Toaster Oven,Kitchen,89.99,40
+12,Air Fryer,Kitchen,99.99,35
+13,Running Shoes,Sports,89.99,95
+14,Yoga Mat,Sports,29.99,150
+15,Dumbbells Set,Sports,149.99,30
+16,Exercise Bike,Sports,399.99,12
+17,Backpack,Travel,59.99,110
+18,Suitcase,Travel,129.99,65
+19,Travel Pillow,Travel,19.99,180
+20,Packing Cubes,Travel,24.99,140
+21,Smartphone,Electronics,799.99,28
+22,Tablet,Electronics,449.99,42
+23,Smartwatch,Electronics,249.99,55
+24,Wireless Earbuds,Electronics,159.99,70
+25,Office Chair,Office,199.99,35
+26,File Cabinet,Office,89.99,50
+27,Printer,Office,149.99,40
+28,Paper Shredder,Office,59.99,65
+29,Rice Cooker,Kitchen,69.99,55
+30,Food Processor,Kitchen,119.99,38

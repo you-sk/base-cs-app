@@ -18,7 +18,9 @@ Docker上で動作するC#アプリケーション開発環境のサンプルで
 .
 ├── Dockerfile          # マルチステージビルド用Dockerfile
 ├── docker-compose.yml  # Docker Compose設定ファイル
-├── Program.cs          # C# Hello Worldアプリケーション
+├── Program.cs          # メインプログラム（Hello World + LINQサンプル起動）
+├── LinqSample.cs      # LINQを使用したCSV処理サンプル
+├── products.csv       # サンプルデータ（30件の商品情報）
 ├── HelloWorld.csproj   # .NET プロジェクトファイル
 ├── .dockerignore       # Dockerビルド時の除外ファイル設定
 ├── LICENSE            # MITライセンス
@@ -44,6 +46,25 @@ docker run cs-hello-world
 ```bash
 docker-compose up
 ```
+
+### LINQサンプルの実行
+
+LINQを使用したCSVファイル処理のサンプルが含まれています：
+
+```bash
+# Dockerを使用
+docker run -v $(pwd):/app cs-hello-world dotnet run -- --linq
+
+# または開発環境で直接実行
+dotnet run -- --linq
+```
+
+このサンプルでは以下の処理を行います：
+- CSVファイル（products.csv）から商品データを読み込み
+- 価格順でのソート
+- カテゴリー別の集計
+- 在庫が少ない商品の抽出
+- 最も在庫価値の高いカテゴリーの特定
 
 ## 開発環境での使用
 
