@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: cs-hello-world
+    volumes:
+      - ./:/app
+    working_dir: /app

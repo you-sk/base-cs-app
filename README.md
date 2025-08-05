@@ -1,0 +1,63 @@
+# C# Docker Application
+
+Docker上で動作するC#アプリケーション開発環境のサンプルです。
+
+## 概要
+
+このプロジェクトは、Docker環境でC#アプリケーションをビルド・実行するための基本的な構成を提供します。
+.NET 8.0を使用し、マルチステージビルドによる最適化されたDockerイメージを作成します。
+
+## 必要な環境
+
+- Docker
+- Docker Compose (オプション)
+
+## プロジェクト構成
+
+```
+.
+├── Dockerfile          # マルチステージビルド用Dockerfile
+├── docker-compose.yml  # Docker Compose設定ファイル
+├── Program.cs          # C# Hello Worldアプリケーション
+├── HelloWorld.csproj   # .NET プロジェクトファイル
+├── .dockerignore       # Dockerビルド時の除外ファイル設定
+└── README.md          # このファイル
+```
+
+## 使用方法
+
+### Dockerを使用した実行
+
+1. Dockerイメージをビルド
+```bash
+docker build -t cs-hello-world .
+```
+
+2. コンテナを実行
+```bash
+docker run cs-hello-world
+```
+
+### Docker Composeを使用した実行
+
+```bash
+docker-compose up
+```
+
+## 開発環境での使用
+
+開発時は、ボリュームマウントを使用してソースコードの変更を即座に反映できます：
+
+```bash
+docker run -v $(pwd):/app -w /app mcr.microsoft.com/dotnet/sdk:8.0 dotnet run
+```
+
+## 技術スタック
+
+- **.NET 8.0**: 最新のLTS版.NETランタイム
+- **Docker**: コンテナ化による環境の標準化
+- **マルチステージビルド**: 最小限のランタイムイメージサイズ
+
+## ライセンス
+
+このプロジェクトはサンプルコードとして提供されています。
