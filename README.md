@@ -21,6 +21,7 @@ Docker上で動作するC#アプリケーション開発環境のサンプルで
 ├── Program.cs          # C# Hello Worldアプリケーション
 ├── HelloWorld.csproj   # .NET プロジェクトファイル
 ├── .dockerignore       # Dockerビルド時の除外ファイル設定
+├── LICENSE            # MITライセンス
 └── README.md          # このファイル
 ```
 
@@ -60,4 +61,4 @@ docker run -v $(pwd):/app -w /app mcr.microsoft.com/dotnet/sdk:8.0 dotnet run
 
 ## ライセンス
 
-このプロジェクトはサンプルコードとして提供されています。
+このプロジェクトはMITライセンスの下で公開されています。詳細は[LICENSE](LICENSE)ファイルを参照してください。
